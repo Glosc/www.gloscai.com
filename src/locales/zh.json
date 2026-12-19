@@ -3,37 +3,59 @@
     "brand": "Glosc AI",
     "openSource": "开源项目",
     "privacy": "隐私政策",
-    "terms": "服务条款"
+    "terms": "服务条款",
+    "home": "首页",
+    "menu": "菜单"
   },
   "hero": {
-    "title1": "Glosc",
-    "title2": "AI",
-    "description": "一家刚起步的 AI 组织，专注于构建实用的 AI 产品与工具，持续沉淀开源能力，并以安全为核心原则。",
-    "ctaProducts": "查看开源项目",
-    "ctaGithub": "GitHub 组织"
-  },
-  "capabilities": {
-    "item1": "AI 产品落地",
-    "item2": "工程化协作",
-    "item3": "安全优先"
+    "intro": "我们是一支专注于实用 AI 产品与工具的开源团队。",
+    "detail": "从跨语言阅读到语音创作，让 AI 融入日常生活。",
+    "ctaProducts": "探索开源项目",
+    "capabilities": ["AI 产品", "开源协作", "安全优先"]
   },
   "openSource": {
-    "eyebrow": "Open Source",
     "title": "开源项目",
-    "description": "在 GitHub 持续沉淀组件、工具链与实验项目，以下为已配置官网的公开仓库。",
-    "loading": "正在从 GitHub 加载项目...",
-    "error": "加载失败，可能触发了 GitHub API 访问限制，请稍后重试。",
+    "search": "搜索项目",
+    "all": "所有语言",
+    "none": "没有找到匹配的项目",
+    "clear": "清除筛选",
+    "error": "暂时无法从 GitHub 更新，当前显示已保存的项目。",
     "empty": "暂无配置了网址的公开项目。",
     "viewRepo": "仓库",
-    "visit": "访问网站"
+    "visit": "访问网站",
+    "organizations": "按 GitHub 组织筛选",
+    "allOrganizations": "全部"
+  },
+  "projects": {
+    "Glosc/LingFlow": "在阅读时即时翻译外语内容，不打断阅读节奏。",
+    "Glosc/Glosc-Copilot": "跨平台 AI 助手，支持聊天、会议和工作区协作。",
+    "Glosc/VoxFlow": "在语音与文字之间自由转换，轻松转写和朗读。",
+    "Glosc/WeaveFlux": "在 Android 设备上本地生成 AI 视频。",
+    "Glosc/Glosc-Images": "在 Android 上通过对话生成、编辑和管理图像。",
+    "Glosc/Can-I-do-it": "用 AI 分析商业计划，评估市场需求和创业风险。",
+    "Glosc/Glosc-Chat": "优先在本地保存数据的跨平台 AI 聊天客户端。",
+    "Glosc/Glosc-Nutri": "记录每日饮食，跟踪热量和营养摄入。",
+    "Glosc/Glosc-2FA": "在 Apple 设备上管理双重验证动态码。",
+    "Glosc/glosc-cat": "听懂猫咪的叫声，试着用猫语回应它。",
+    "Glosc/Glosc-bot": "在 GitHub 上自动处理项目请求的机器人。",
+    "Glosc/www.gloscai.com": "Glosc AI 官网与开源项目目录的源代码。",
+    "GlossMod/Gloss-Mod-Manager": "用 Gloss Mod Manager 安装、管理和更新多款游戏的模组。",
+    "GlossMod/UnityScriptTrainer": "为多款 Unity 游戏提供内置修改器。",
+    "GlossMod/RDR2NativeTrainer": "《荒野大镖客：救赎 2》单人模式修改器。",
+    "GlossMod/nativedb": "查询 GTA V 和荒野大镖客系列的原生函数、参数与签名。",
+    "AgentMods/Agent-Mod-Manager": "通过 AI 智能体管理游戏模组。",
+    "aoe-top/rocom.aoe.top": "洛克王国工具箱，提供图鉴查询、配对与孵蛋工具。",
+    "aoe-top/wiki.aoe.top": "小莫的维基库，收录技术笔记和实用资料。",
+    "aoe-top/tools.aoe.top": "小莫的工具箱，集合日常使用的在线工具。",
+    "aoe-top/blog.aoe.top": "小莫的个人博客，记录编程实践和开发心得。",
+    "aoe-top/status.aoe.top": "查看各站点和服务的运行状态。",
+    "aoe-top/www.aoe.top": "小莫的个人主页，分享项目与编程经验。",
+    "aoe-top/tarot.aoe.top": "在线抽取塔罗牌，查阅牌意。"
   },
   "footer": {
     "backToTop": "返回顶部",
-    "openSource": "开源项目",
-    "github": "GitHub",
-    "privacy": "隐私政策",
-    "terms": "服务条款",
-    "rights": "© {year} Glosc AI. 保留所有权利。"
+    "rights": "© {year} Glosc AI. 保留所有权利。",
+    "friends": "友情链接"
   },
   "theme": {
     "toggle": "切换主题"
@@ -43,8 +65,8 @@
   },
   "legal": {
     "backHome": "返回首页",
-    "notAvailable": "当前语言暂无翻译，以下显示{lang}版本。",
-    "chinese": "中文",
-    "english": "英文"
-  }
+    "contents": "本页目录"
+  },
+  "retry": "重试",
+  "missing": "未找到页面"
 }

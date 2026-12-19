@@ -1,24 +1,28 @@
-import MarkdownIt from 'markdown-it'
+import type { Page } from '@/i18n'
 
-const md = new MarkdownIt({ html: false, linkify: true, breaks: false })
-
-const legalDocs = import.meta.glob('/src/content/legal/*.md', {
-  query: '?raw',
-  import: 'default',
-  eager: true,
-}) as Record<string, string>
-
-function getDoc(slug: 'privacy' | 'terms', lang: 'zh' | 'en'): string {
-  const path = `/src/content/legal/${slug}.${lang}.md`
-  const raw = legalDocs[path]
-  if (!raw) {
-    throw new Error(`Missing legal document: ${path}`)
-  }
-  return raw
+export type LegalDocument = {
+  title: string
+  updated: string
+  sections: { id: string; title: string }[]
+  html: string
 }
 
-export function renderLegalDoc(slug: 'privacy' | 'terms', locale: string) {
-  const lang = locale === 'zh' ? 'zh' : 'en'
-  const raw = getDoc(slug, lang)
-  return { html: md.render(raw), lang }
+const documents = import.meta.glob<LegalDocument>('../content/legal/*.md', {
+  query: '?legal',
+  import: 'default',
+})
+
+// React's use() must receive the same promise across render attempts.
+const cache = new Map<string, Promise<LegalDocument>>()
+
+export function loadLegalDocument(page: Exclude<Page, 'home'>, language: string) {
+  const path = `../content/legal/${page}.${language}.md`
+  const cached = cache.get(path)
+  if (cached) return cached
+
+  const load = documents[path]
+  if (!load) throw new Error(`Missing legal document: ${path}`)
+  const document = load()
+  cache.set(path, document)
+  return document
 }

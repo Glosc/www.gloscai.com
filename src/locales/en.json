@@ -3,37 +3,59 @@
     "brand": "Glosc AI",
     "openSource": "Open Source",
     "privacy": "Privacy Policy",
-    "terms": "Terms of Service"
+    "terms": "Terms of Service",
+    "home": "Home",
+    "menu": "Menu"
   },
   "hero": {
-    "title1": "Glosc",
-    "title2": "AI",
-    "description": "An early-stage AI organization building practical AI products and tools, growing an open-source foundation, with security as a core principle.",
-    "ctaProducts": "View open source",
-    "ctaGithub": "GitHub Org"
-  },
-  "capabilities": {
-    "item1": "AI product delivery",
-    "item2": "Engineering collaboration",
-    "item3": "Security first"
+    "intro": "We build open source AI tools for everyday life.",
+    "detail": "Read across languages, turn speech into text, and create with AI.",
+    "ctaProducts": "Explore projects",
+    "capabilities": ["AI products", "Open source", "Security first"]
   },
   "openSource": {
-    "eyebrow": "Open Source",
-    "title": "Open Source Projects",
-    "description": "We continuously build components, tooling, and experiments on GitHub. Below are public repositories with a configured website.",
-    "loading": "Loading projects from GitHub...",
-    "error": "Failed to load. This may be due to GitHub API rate limits, please try again later.",
+    "title": "Open source projects",
+    "search": "Search projects",
+    "all": "All languages",
+    "none": "No projects match your search",
+    "clear": "Clear filters",
+    "error": "GitHub is unavailable. Showing saved projects.",
     "empty": "No public projects with a website configured yet.",
     "viewRepo": "Repo",
-    "visit": "Visit site"
+    "visit": "Visit site",
+    "organizations": "Filter by GitHub organization",
+    "allOrganizations": "All"
+  },
+  "projects": {
+    "Glosc/LingFlow": "Translate as you read without losing your place.",
+    "Glosc/Glosc-Copilot": "An AI assistant for chats, meetings and shared workspaces.",
+    "Glosc/VoxFlow": "Transcribe recordings or turn written text into speech.",
+    "Glosc/WeaveFlux": "Generate AI videos locally on Android.",
+    "Glosc/Glosc-Images": "Create, edit and organize AI images on Android.",
+    "Glosc/Can-I-do-it": "Evaluate market demand and risks in a business plan.",
+    "Glosc/Glosc-Chat": "A local-first AI chat app for desktop and mobile.",
+    "Glosc/Glosc-Nutri": "Log meals and track daily calories and nutrients.",
+    "Glosc/Glosc-2FA": "Manage two-factor authentication codes on Apple devices.",
+    "Glosc/glosc-cat": "Explore cat sounds and play responses to your cat.",
+    "Glosc/Glosc-bot": "Automate project requests on GitHub.",
+    "Glosc/www.gloscai.com": "Source code for the Glosc AI website and project directory.",
+    "GlossMod/Gloss-Mod-Manager": "Install, manage and update mods across games with Gloss Mod Manager.",
+    "GlossMod/UnityScriptTrainer": "In-game trainers for a range of Unity games.",
+    "GlossMod/RDR2NativeTrainer": "A single-player trainer for Red Dead Redemption 2.",
+    "GlossMod/nativedb": "Look up native functions, parameters and signatures for GTA V and Red Dead Redemption games.",
+    "AgentMods/Agent-Mod-Manager": "Manage game mods with an AI agent.",
+    "aoe-top/rocom.aoe.top": "A Roco Kingdom toolbox with a field guide, pairing and hatching tools.",
+    "aoe-top/wiki.aoe.top": "XiaoMo’s wiki of technical notes and practical resources.",
+    "aoe-top/tools.aoe.top": "XiaoMo’s collection of online tools for everyday tasks.",
+    "aoe-top/blog.aoe.top": "Programming notes and development stories from XiaoMo.",
+    "aoe-top/status.aoe.top": "Check the status of websites and services.",
+    "aoe-top/www.aoe.top": "XiaoMo’s personal site for projects and programming tips.",
+    "aoe-top/tarot.aoe.top": "Draw tarot cards online and explore their meanings."
   },
   "footer": {
     "backToTop": "Back to top",
-    "openSource": "Open Source",
-    "github": "GitHub",
-    "privacy": "Privacy Policy",
-    "terms": "Terms of Service",
-    "rights": "© {year} Glosc AI. All rights reserved."
+    "rights": "© {year} Glosc AI. All rights reserved.",
+    "friends": "Friends"
   },
   "theme": {
     "toggle": "Toggle theme"
@@ -43,8 +65,8 @@
   },
   "legal": {
     "backHome": "Back to home",
-    "notAvailable": "This page isn't translated yet, showing the {lang} version below.",
-    "chinese": "Chinese",
-    "english": "English"
-  }
+    "contents": "On this page"
+  },
+  "retry": "Retry",
+  "missing": "Page not found"
 }

@@ -1,38 +1,44 @@
 # Terms of Service
 
-Last updated: August 17, 2026
+Last updated: December 19, 2026
 
-Welcome to the website and products operated by Glosc AI ("we", "us", or "our"). Please read these Terms of Service carefully before using our website or products. By accessing or using this website and our products, you agree to be bound by these terms.
+Welcome to Glosc AI, operated by 上海格罗斯克科技有限公司 (“we”, “us” or “our”). These terms apply to gloscai.com, our mobile apps, desktop clients and other products and services (the “Services”). Read these terms before downloading, installing or using the Services. By accessing or using the Services, you agree to these terms.
 
 ## 1. Description of Service
 
-Glosc AI is an organization focused on building practical AI products and tools. This website is used to showcase our product portfolio, open-source projects, and related information. Some of our products may be offered through independent subdomains or third-party platforms; the terms specific to those products govern their use.
+We build AI products and tools and showcase products and open source projects on our website. Some Services are available through separate domains, app stores or other platforms. Product-specific terms, where provided, govern the features and conditions of use specific to that product.
 
 ## 2. Acceptable Use
 
-When using this website and our products, you agree not to:
+When using the Services, you agree not to:
 
 - Engage in any activity that violates applicable laws or regulations;
 - Attempt unauthorized access to our systems, data, or other users' accounts;
-- Interfere with or disrupt the normal operation of the website, including malicious attacks, scraping, or excessive requests;
+- Disrupt the website, apps, clients or related systems through malicious attacks, scraping or excessive requests;
 - Impersonate any person or entity or provide false information.
 
 ## 3. Open-Source Projects and Third-Party Content
 
-This website dynamically retrieves open-source project information from public repositories in our GitHub organization for display purposes. Those projects are governed by the open-source licenses declared in their respective repositories, independent of these Terms. Links to third-party websites (including individual product sites, GitHub repositories, and friendly links) are governed by that third party's own terms and privacy policy; we are not responsible for the content or conduct of third-party websites.
+Our website lists public projects from several GitHub organizations. The license in each repository governs the use, modification and distribution of that project. When you follow an external link or choose a third-party service, please review that provider’s terms and privacy policy.
 
-## 4. Intellectual Property
+## 4. Advertising and Promotions
 
-The design, copy, and code of this website (excluding portions explicitly licensed as open source) are owned by Glosc AI. No part may be copied, modified, or used for commercial purposes without written permission.
+Some Services may display ads or sponsored content. Displaying an ad does not mean we endorse the advertiser or guarantee its products. An ad may open a third-party website or app. Before purchasing or subscribing, check the seller, price, renewal and refund terms.
 
-## 5. Disclaimer
+See [Advertising and Your Choices in our Privacy Policy](./privacy#section-4) for details about data use and personalization. To report a misleading ad or other issue, email us below with the product name and details of the ad.
 
-This website and our products are provided "as is". We do not warrant that they are entirely error-free, uninterrupted, or fit for your particular needs. To the fullest extent permitted by law, we are not liable for any direct or indirect losses arising from your use of, or inability to use, this website or our products.
+## 5. Intellectual Property
 
-## 6. Changes to These Terms
+We or the respective rights holders own the designs, text, trademarks and code in the Services. You may not copy, modify, distribute or use them commercially without permission, except as allowed by law, an open source license or another applicable authorization.
 
-We may revise these Terms of Service as our business evolves. Any changes will be posted on this page along with an updated "Last updated" date. Continued use of this website after changes take effect constitutes your acceptance of the revised terms.
+## 6. Disclaimer
 
-## 7. Contact Us
+The Services are provided “as is”. We do not warrant that they are error-free, uninterrupted or fit for your particular needs. To the fullest extent permitted by law, we are not liable for direct or indirect losses arising from your use of, or inability to use, the Services.
 
-If you have any questions about these Terms of Service, please reach out via our [GitHub organization](https://github.com/Glosc).
+## 7. Changes to These Terms
+
+We may revise these terms as our business evolves. We will post changes on this page and update the date above. Continued use of the Services after changes take effect constitutes acceptance of the revised terms.
+
+## 8. Contact Us
+
+For questions about these terms, a product or an ad, email [support@gloscai.com](mailto:support@gloscai.com) or contact us through our [GitHub organization](https://github.com/Glosc).

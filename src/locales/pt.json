@@ -3,37 +3,59 @@
     "brand": "Glosc AI",
     "openSource": "Código aberto",
     "privacy": "Política de privacidade",
-    "terms": "Termos de serviço"
+    "terms": "Termos de serviço",
+    "home": "Início",
+    "menu": "Menu"
   },
   "hero": {
-    "title1": "Glosc",
-    "title2": "AI",
-    "description": "Uma organização de IA em estágio inicial que constrói produtos e ferramentas de IA práticos, cultiva uma base de código aberto e coloca a segurança como princípio central.",
-    "ctaProducts": "Ver código aberto",
-    "ctaGithub": "Organização no GitHub"
-  },
-  "capabilities": {
-    "item1": "Entrega de produtos de IA",
-    "item2": "Colaboração de engenharia",
-    "item3": "Segurança em primeiro lugar"
+    "intro": "Criamos ferramentas de IA de código aberto para o dia a dia.",
+    "detail": "Leia em outros idiomas, transcreva sua voz e crie conteúdo em áudio.",
+    "ctaProducts": "Ver projetos",
+    "capabilities": ["Produtos de IA", "Código aberto", "Segurança"]
   },
   "openSource": {
-    "eyebrow": "Open Source",
     "title": "Projetos de código aberto",
-    "description": "Construímos continuamente componentes, ferramentas e experimentos no GitHub. Abaixo estão os repositórios públicos com um site configurado.",
-    "loading": "Carregando projetos do GitHub...",
-    "error": "Falha ao carregar, possivelmente devido ao limite de requisições da API do GitHub. Tente novamente mais tarde.",
+    "search": "Buscar projetos",
+    "all": "Todas as linguagens",
+    "none": "Nenhum projeto encontrado",
+    "clear": "Limpar filtros",
+    "error": "GitHub indisponível. Mostrando os projetos salvos.",
     "empty": "Ainda não há projetos públicos com um site configurado.",
     "viewRepo": "Repositório",
-    "visit": "Visitar site"
+    "visit": "Visitar site",
+    "organizations": "Filtrar por organização do GitHub",
+    "allOrganizations": "Todos"
+  },
+  "projects": {
+    "Glosc/LingFlow": "Traduza textos sem interromper a leitura.",
+    "Glosc/Glosc-Copilot": "Assistente de IA para conversas, reuniões e trabalho em equipe.",
+    "Glosc/VoxFlow": "Transcreva gravações ou converta texto em voz.",
+    "Glosc/WeaveFlux": "Gere vídeos com IA no seu dispositivo Android.",
+    "Glosc/Glosc-Images": "Crie, edite e organize imagens com IA no Android.",
+    "Glosc/Can-I-do-it": "Analise a demanda e os riscos de um plano de negócios.",
+    "Glosc/Glosc-Chat": "Chat com IA que prioriza o armazenamento local.",
+    "Glosc/Glosc-Nutri": "Registre refeições, calorias e nutrientes.",
+    "Glosc/Glosc-2FA": "Gerencie códigos de dois fatores em dispositivos Apple.",
+    "Glosc/glosc-cat": "Explore miados e responda ao seu gato.",
+    "Glosc/Glosc-bot": "Automatize o atendimento de solicitações no GitHub.",
+    "Glosc/www.gloscai.com": "Código do site da Glosc AI e do catálogo de projetos.",
+    "GlossMod/Gloss-Mod-Manager": "Instale, gerencie e atualize mods de vários jogos com o Gloss Mod Manager.",
+    "GlossMod/UnityScriptTrainer": "Ferramentas de modificação integradas a vários jogos Unity.",
+    "GlossMod/RDR2NativeTrainer": "Um treinador para o modo solo de Red Dead Redemption 2.",
+    "GlossMod/nativedb": "Consulte funções nativas e parâmetros de GTA V e da série Red Dead Redemption.",
+    "AgentMods/Agent-Mod-Manager": "Gerencie mods de jogos com um agente de IA.",
+    "aoe-top/rocom.aoe.top": "Guia e ferramentas de reprodução e incubação de Roco Kingdom.",
+    "aoe-top/wiki.aoe.top": "A wiki de XiaoMo com notas técnicas e recursos úteis.",
+    "aoe-top/tools.aoe.top": "Ferramentas online de XiaoMo para tarefas do dia a dia.",
+    "aoe-top/blog.aoe.top": "Blog de XiaoMo sobre programação e desenvolvimento.",
+    "aoe-top/status.aoe.top": "Verifique o estado de sites e serviços.",
+    "aoe-top/www.aoe.top": "Site pessoal de XiaoMo com projetos e dicas de programação.",
+    "aoe-top/tarot.aoe.top": "Tire cartas de tarô online e conheça seus significados."
   },
   "footer": {
     "backToTop": "Voltar ao topo",
-    "openSource": "Código aberto",
-    "github": "GitHub",
-    "privacy": "Política de privacidade",
-    "terms": "Termos de serviço",
-    "rights": "© {year} Glosc AI. Todos os direitos reservados."
+    "rights": "© {year} Glosc AI. Todos os direitos reservados.",
+    "friends": "Sites parceiros"
   },
   "theme": {
     "toggle": "Alternar tema"
@@ -43,8 +65,8 @@
   },
   "legal": {
     "backHome": "Voltar para o início",
-    "notAvailable": "Esta página ainda não foi traduzida, a versão em {lang} é exibida abaixo.",
-    "chinese": "chinês",
-    "english": "inglês"
-  }
+    "contents": "Nesta página"
+  },
+  "retry": "Tentar de novo",
+  "missing": "Página não encontrada"
 }

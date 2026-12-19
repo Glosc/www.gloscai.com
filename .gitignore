@@ -39,3 +39,9 @@ __screenshots__/
 *.timestamp-*-*.mjs
 
 .agents
+# Local design exports and browser inspection
+.stitch/designs/
+output/playwright/
+.playwright-cli/
+output
+.stitch

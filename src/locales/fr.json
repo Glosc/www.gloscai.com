@@ -3,37 +3,59 @@
     "brand": "Glosc AI",
     "openSource": "Open Source",
     "privacy": "Politique de confidentialité",
-    "terms": "Conditions d'utilisation"
+    "terms": "Conditions d'utilisation",
+    "home": "Accueil",
+    "menu": "Menu"
   },
   "hero": {
-    "title1": "Glosc",
-    "title2": "AI",
-    "description": "Une organisation IA en devenir qui construit des produits et outils IA pratiques, développe une base open source et place la sécurité au cœur de ses principes.",
-    "ctaProducts": "Voir l'open source",
-    "ctaGithub": "Organisation GitHub"
-  },
-  "capabilities": {
-    "item1": "Livraison de produits IA",
-    "item2": "Collaboration d'ingénierie",
-    "item3": "Sécurité avant tout"
+    "intro": "Notre équipe crée des outils d’IA open source pour le quotidien.",
+    "detail": "Lisez dans plusieurs langues et passez de la voix au texte en toute simplicité.",
+    "ctaProducts": "Voir les projets",
+    "capabilities": ["Produits IA", "Open source", "Sécurité"]
   },
   "openSource": {
-    "eyebrow": "Open Source",
     "title": "Projets Open Source",
-    "description": "Nous construisons en continu des composants, des outils et des expérimentations sur GitHub. Voici les dépôts publics avec un site configuré.",
-    "loading": "Chargement des projets depuis GitHub...",
-    "error": "Échec du chargement, probablement dû à une limite de l'API GitHub. Merci de réessayer plus tard.",
+    "search": "Rechercher un projet",
+    "all": "Tous les langages",
+    "none": "Aucun projet trouvé",
+    "clear": "Effacer les filtres",
+    "error": "GitHub est indisponible. Voici les projets enregistrés.",
     "empty": "Aucun projet public avec un site configuré pour le moment.",
     "viewRepo": "Dépôt",
-    "visit": "Visiter le site"
+    "visit": "Visiter le site",
+    "organizations": "Filtrer par organisation GitHub",
+    "allOrganizations": "Tous"
+  },
+  "projects": {
+    "Glosc/LingFlow": "Traduisez des textes sans interrompre votre lecture.",
+    "Glosc/Glosc-Copilot": "Un assistant IA pour les discussions, les réunions et le travail en équipe.",
+    "Glosc/VoxFlow": "Transcrivez vos enregistrements et écoutez vos textes.",
+    "Glosc/WeaveFlux": "Créez des vidéos par IA en local sur Android.",
+    "Glosc/Glosc-Images": "Créez, retouchez et classez des images IA sur Android.",
+    "Glosc/Can-I-do-it": "Évaluez la demande et les risques d’un projet commercial.",
+    "Glosc/Glosc-Chat": "Une application de chat IA privilégiant le stockage local.",
+    "Glosc/Glosc-Nutri": "Suivez vos repas, vos calories et vos apports nutritionnels.",
+    "Glosc/Glosc-2FA": "Gérez vos codes de double authentification sur les appareils Apple.",
+    "Glosc/glosc-cat": "Explorez les miaulements et répondez à votre chat.",
+    "Glosc/Glosc-bot": "Automatisez le traitement des demandes sur GitHub.",
+    "Glosc/www.gloscai.com": "Le code du site Glosc AI et du catalogue de projets.",
+    "GlossMod/Gloss-Mod-Manager": "Installez, gérez et mettez à jour les mods de plusieurs jeux avec Gloss Mod Manager.",
+    "GlossMod/UnityScriptTrainer": "Des outils de modification intégrés à plusieurs jeux Unity.",
+    "GlossMod/RDR2NativeTrainer": "Un outil de modification pour le mode solo de Red Dead Redemption 2.",
+    "GlossMod/nativedb": "Consultez les fonctions natives et leurs paramètres dans GTA V et la série Red Dead Redemption.",
+    "AgentMods/Agent-Mod-Manager": "Gérez vos mods de jeux avec un agent IA.",
+    "aoe-top/rocom.aoe.top": "Guide, outils de reproduction et d’éclosion pour Roco Kingdom.",
+    "aoe-top/wiki.aoe.top": "Le wiki de XiaoMo regroupe notes techniques et ressources pratiques.",
+    "aoe-top/tools.aoe.top": "Les outils en ligne de XiaoMo pour les tâches du quotidien.",
+    "aoe-top/blog.aoe.top": "Le blog de XiaoMo sur la programmation et le développement.",
+    "aoe-top/status.aoe.top": "Vérifiez la disponibilité des sites et des services.",
+    "aoe-top/www.aoe.top": "Les projets et conseils de programmation de XiaoMo sur son site personnel.",
+    "aoe-top/tarot.aoe.top": "Tirez des cartes de tarot en ligne et découvrez leur signification."
   },
   "footer": {
     "backToTop": "Retour en haut",
-    "openSource": "Open Source",
-    "github": "GitHub",
-    "privacy": "Politique de confidentialité",
-    "terms": "Conditions d'utilisation",
-    "rights": "© {year} Glosc AI. Tous droits réservés."
+    "rights": "© {year} Glosc AI. Tous droits réservés.",
+    "friends": "Sites amis"
   },
   "theme": {
     "toggle": "Changer de thème"
@@ -43,8 +65,8 @@
   },
   "legal": {
     "backHome": "Retour à l'accueil",
-    "notAvailable": "Cette page n'est pas encore traduite, la version {lang} est affichée ci-dessous.",
-    "chinese": "chinoise",
-    "english": "anglaise"
-  }
+    "contents": "Sur cette page"
+  },
+  "retry": "Réessayer",
+  "missing": "Page introuvable"
 }

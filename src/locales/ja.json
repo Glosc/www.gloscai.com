@@ -3,37 +3,59 @@
     "brand": "Glosc AI",
     "openSource": "オープンソース",
     "privacy": "プライバシーポリシー",
-    "terms": "利用規約"
+    "terms": "利用規約",
+    "home": "ホーム",
+    "menu": "メニュー"
   },
   "hero": {
-    "title1": "Glosc",
-    "title2": "AI",
-    "description": "実用的な AI プロダクトとツールの構築に取り組む新進の AI 組織です。オープンソースの蓄積を続け、セキュリティを核心的な原則としています。",
-    "ctaProducts": "オープンソースを見る",
-    "ctaGithub": "GitHub 組織"
-  },
-  "capabilities": {
-    "item1": "AI プロダクトの実装",
-    "item2": "エンジニアリング協業",
-    "item3": "セキュリティ優先"
+    "intro": "私たちは、日々の暮らしに役立つ AI ツールを開発するオープンソースチームです。",
+    "detail": "外国語の読書や音声の作成を、もっと身近に。",
+    "ctaProducts": "プロジェクトを見る",
+    "capabilities": ["AI 製品", "オープンソース", "安全第一"]
   },
   "openSource": {
-    "eyebrow": "Open Source",
     "title": "オープンソースプロジェクト",
-    "description": "GitHub 上でコンポーネント、ツールチェーン、実験プロジェクトを継続的に構築しています。以下はウェブサイトが設定された公開リポジトリです。",
-    "loading": "GitHub からプロジェクトを読み込んでいます...",
-    "error": "読み込みに失敗しました。GitHub API のレート制限の可能性があります。しばらくしてから再試行してください。",
+    "search": "プロジェクトを検索",
+    "all": "すべての言語",
+    "none": "該当するプロジェクトがありません",
+    "clear": "条件をクリア",
+    "error": "GitHub から更新できないため、保存済みの一覧を表示しています。",
     "empty": "ウェブサイトが設定された公開プロジェクトはまだありません。",
     "viewRepo": "リポジトリ",
-    "visit": "サイトを見る"
+    "visit": "サイトを見る",
+    "organizations": "GitHub 組織で絞り込む",
+    "allOrganizations": "すべて"
+  },
+  "projects": {
+    "Glosc/LingFlow": "文章を読みながらその場で翻訳。",
+    "Glosc/Glosc-Copilot": "チャット、会議、共同作業に対応する AI アシスタント。",
+    "Glosc/VoxFlow": "音声の文字起こしとテキストの読み上げ。",
+    "Glosc/WeaveFlux": "Android 端末上で AI 動画を生成。",
+    "Glosc/Glosc-Images": "Android で AI 画像を生成、編集、整理。",
+    "Glosc/Can-I-do-it": "事業計画の市場需要とリスクを AI で分析。",
+    "Glosc/Glosc-Chat": "端末での保存を優先する AI チャットアプリ。",
+    "Glosc/Glosc-Nutri": "毎日の食事とカロリー、栄養素を記録。",
+    "Glosc/Glosc-2FA": "Apple 端末で二要素認証コードを管理。",
+    "Glosc/glosc-cat": "猫の鳴き声を聞いたり、猫語で応答したりできます。",
+    "Glosc/Glosc-bot": "GitHub のリクエスト処理を自動化。",
+    "Glosc/www.gloscai.com": "Glosc AI 公式サイトとプロジェクト一覧のソースコード。",
+    "GlossMod/Gloss-Mod-Manager": "Gloss Mod Manager で複数のゲームの MOD を導入、管理、更新。",
+    "GlossMod/UnityScriptTrainer": "複数の Unity ゲームで使えるゲーム内トレーナー。",
+    "GlossMod/RDR2NativeTrainer": "レッド・デッド・リデンプション 2 のシングルプレイ用トレーナー。",
+    "GlossMod/nativedb": "GTA V とレッド・デッド・リデンプションシリーズのネイティブ関数や引数を検索。",
+    "AgentMods/Agent-Mod-Manager": "AI エージェントでゲームの MOD を管理。",
+    "aoe-top/rocom.aoe.top": "洛克王国の図鑑やペアリング、孵化に役立つツール集。",
+    "aoe-top/wiki.aoe.top": "技術メモと参考資料をまとめた XiaoMo の Wiki。",
+    "aoe-top/tools.aoe.top": "XiaoMo が作った日常に役立つオンラインツール集。",
+    "aoe-top/blog.aoe.top": "プログラミングや開発の経験を綴る XiaoMo のブログ。",
+    "aoe-top/status.aoe.top": "サイトやサービスの稼働状況を確認。",
+    "aoe-top/www.aoe.top": "プロジェクトやプログラミングの知識を紹介する XiaoMo の個人サイト。",
+    "aoe-top/tarot.aoe.top": "オンラインでタロットカードを引いて意味を確認。"
   },
   "footer": {
     "backToTop": "トップに戻る",
-    "openSource": "オープンソース",
-    "github": "GitHub",
-    "privacy": "プライバシーポリシー",
-    "terms": "利用規約",
-    "rights": "© {year} Glosc AI. All rights reserved."
+    "rights": "© {year} Glosc AI. 無断転載を禁じます。",
+    "friends": "関連リンク"
   },
   "theme": {
     "toggle": "テーマを切り替え"
@@ -43,8 +65,8 @@
   },
   "legal": {
     "backHome": "ホームに戻る",
-    "notAvailable": "このページはまだ翻訳されていません。以下に{lang}版を表示します。",
-    "chinese": "中国語",
-    "english": "英語"
-  }
+    "contents": "目次"
+  },
+  "retry": "再試行",
+  "missing": "ページが見つかりません"
 }

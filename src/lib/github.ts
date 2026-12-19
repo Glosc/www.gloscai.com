@@ -1,11 +1,43 @@
+import projects from '@/content/projects.json'
+
+export const organizationUrl = 'https://github.com/Glosc'
+
+const excludedProjects = new Set([
+  'GlossMod/gmm-expands',
+  'GlossMod/gmm-plug-in',
+  'GlossMod/ActionUpdateMod',
+  'GlossMod/language',
+  'GlossMod/api.glossmod.com',
+  'aoe-top/dbsm.aoe.top',
+  'aoe-top/mbti.aoe.top',
+  'aoe-top/ai.aoe.top',
+  'aoe-top/mcp.aoe.top',
+  'aoe-top/tkdrz.game.aoe.top',
+  'aoe-top/image.aoe.top',
+  'aoe-top/cdn.aoe.top',
+  'aoe-top/proxy.aoe.top',
+])
+
+function isListed(organization: string, name: string) {
+  return !excludedProjects.has(`${organization}/${name}`)
+}
+
 export type OrgRepo = {
+  organization: string
   name: string
-  description: string | null
+  description?: string | null
   htmlUrl: string
   homepage: string
   stars: number
   language: string | null
 }
+
+// The first paint and the offline fallback use the same public repository snapshot.
+export const initialProjects: OrgRepo[] = projects.filter((repo) =>
+  isListed(repo.organization, repo.name),
+)
+export const organizations = [...new Set(initialProjects.map((project) => project.organization))]
+const projectOrder = new Map(initialProjects.map((repo, index) => [repo.htmlUrl, index]))
 
 type GithubRepoResponse = {
   name: string
@@ -14,31 +46,34 @@ type GithubRepoResponse = {
   homepage: string | null
   stargazers_count: number
   language: string | null
+  private: boolean
   fork: boolean
   archived: boolean
 }
 
-export async function fetchOrgPublicRepos(org: string): Promise<OrgRepo[]> {
-  const repos: OrgRepo[] = []
-  let page = 1
+function isWebUrl(url: unknown): url is string {
+  if (typeof url !== 'string') return false
+  try {
+    return ['https:', 'http:'].includes(new URL(url).protocol)
+  } catch {
+    return false
+  }
+}
 
-  while (true) {
+async function fetchOrgPublicRepos(organization: string, signal: AbortSignal) {
+  const repos = new Map<string, OrgRepo>()
+  for (let page = 1; ; page++) {
     const response = await fetch(
-      `https://api.github.com/orgs/${encodeURIComponent(org)}/repos?type=public&per_page=100&sort=updated&page=${page}`,
-      { headers: { Accept: 'application/vnd.github+json' } },
+      `https://api.github.com/orgs/${organization}/repos?type=public&per_page=100&sort=updated&page=${page}`,
+      { signal, headers: { Accept: 'application/vnd.github+json' } },
     )
-
-    if (!response.ok) {
-      throw new Error(`GitHub API 请求失败: ${response.status}`)
-    }
-
-    const data = (await response.json()) as GithubRepoResponse[]
-
+    if (!response.ok) throw new Error(`GitHub API: ${response.status}`)
+    const data: GithubRepoResponse[] = await response.json()
     for (const repo of data) {
-      if (repo.fork || repo.archived) continue
-      if (!repo.homepage || !repo.homepage.trim()) continue
-
-      repos.push({
+      if (repo.private || repo.fork || repo.archived || !isListed(organization, repo.name)) continue
+      if (!isWebUrl(repo.homepage) || !isWebUrl(repo.html_url)) continue
+      repos.set(repo.html_url, {
+        organization,
         name: repo.name,
         description: repo.description,
         htmlUrl: repo.html_url,
@@ -47,10 +82,29 @@ export async function fetchOrgPublicRepos(org: string): Promise<OrgRepo[]> {
         language: repo.language,
       })
     }
-
     if (data.length < 100) break
-    page += 1
   }
 
-  return repos.sort((a, b) => b.stars - a.stars)
+  // Keep equal-star projects in a stable order as their update times change.
+  return [...repos.values()].sort(
+    (a, b) =>
+      b.stars - a.stars ||
+      (projectOrder.get(a.htmlUrl) ?? initialProjects.length) -
+        (projectOrder.get(b.htmlUrl) ?? initialProjects.length),
+  )
+}
+
+export async function fetchProjects(signal: AbortSignal) {
+  const results = await Promise.allSettled(
+    organizations.map((organization) => fetchOrgPublicRepos(organization, signal)),
+  )
+  // Preserve the display order and fall back only for the organizations that failed.
+  const unavailable: string[] = []
+  const projects = results.flatMap((result, index) => {
+    if (result.status === 'fulfilled') return result.value
+    const organization = organizations[index]!
+    unavailable.push(organization)
+    return initialProjects.filter((project) => project.organization === organization)
+  })
+  return { projects, unavailable }
 }

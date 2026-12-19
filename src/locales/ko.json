@@ -3,37 +3,59 @@
     "brand": "Glosc AI",
     "openSource": "오픈소스",
     "privacy": "개인정보 처리방침",
-    "terms": "이용약관"
+    "terms": "이용약관",
+    "home": "홈",
+    "menu": "메뉴"
   },
   "hero": {
-    "title1": "Glosc",
-    "title2": "AI",
-    "description": "실용적인 AI 제품과 도구를 만드는 초기 단계의 AI 조직입니다. 오픈소스 역량을 꾸준히 쌓고 있으며, 보안을 핵심 원칙으로 삼습니다.",
-    "ctaProducts": "오픈소스 보기",
-    "ctaGithub": "GitHub 조직"
-  },
-  "capabilities": {
-    "item1": "AI 제품 구현",
-    "item2": "엔지니어링 협업",
-    "item3": "보안 우선"
+    "intro": "우리는 일상에 도움이 되는 AI 도구를 만드는 오픈소스 팀입니다.",
+    "detail": "다국어 읽기부터 음성 제작까지, AI를 더 쉽게 활용하세요.",
+    "ctaProducts": "프로젝트 둘러보기",
+    "capabilities": ["AI 제품", "오픈소스", "보안 우선"]
   },
   "openSource": {
-    "eyebrow": "Open Source",
     "title": "오픈소스 프로젝트",
-    "description": "GitHub에서 컴포넌트, 툴체인, 실험 프로젝트를 지속적으로 쌓아가고 있습니다. 아래는 웹사이트가 설정된 공개 저장소입니다.",
-    "loading": "GitHub에서 프로젝트를 불러오는 중...",
-    "error": "불러오기에 실패했습니다. GitHub API 요청 제한일 수 있으니 잠시 후 다시 시도해 주세요.",
+    "search": "프로젝트 검색",
+    "all": "모든 언어",
+    "none": "일치하는 프로젝트가 없습니다",
+    "clear": "필터 초기화",
+    "error": "GitHub에 연결할 수 없어 저장된 프로젝트를 표시합니다.",
     "empty": "웹사이트가 설정된 공개 프로젝트가 아직 없습니다.",
     "viewRepo": "저장소",
-    "visit": "사이트 방문"
+    "visit": "사이트 방문",
+    "organizations": "GitHub 조직별 필터",
+    "allOrganizations": "전체"
+  },
+  "projects": {
+    "Glosc/LingFlow": "읽던 흐름을 끊지 않고 바로 번역하세요.",
+    "Glosc/Glosc-Copilot": "채팅, 회의, 협업을 지원하는 AI 도우미입니다.",
+    "Glosc/VoxFlow": "음성을 텍스트로 변환하고 글을 읽어 줍니다.",
+    "Glosc/WeaveFlux": "Android 기기에서 AI 동영상을 생성합니다.",
+    "Glosc/Glosc-Images": "Android에서 AI 이미지를 만들고 편집하고 정리합니다.",
+    "Glosc/Can-I-do-it": "AI로 사업 계획의 시장 수요와 위험을 분석합니다.",
+    "Glosc/Glosc-Chat": "로컬 저장을 우선하는 AI 채팅 앱입니다.",
+    "Glosc/Glosc-Nutri": "매일 식사, 칼로리, 영양소를 기록하세요.",
+    "Glosc/Glosc-2FA": "Apple 기기에서 2단계 인증 코드를 관리합니다.",
+    "Glosc/glosc-cat": "고양이 울음소리를 듣고 고양이 말로 답해 보세요.",
+    "Glosc/Glosc-bot": "GitHub에서 프로젝트 요청 처리를 자동화합니다.",
+    "Glosc/www.gloscai.com": "Glosc AI 웹사이트와 프로젝트 목록의 소스 코드입니다.",
+    "GlossMod/Gloss-Mod-Manager": "Gloss Mod Manager로 여러 게임의 모드를 설치하고 관리하고 업데이트하세요.",
+    "GlossMod/UnityScriptTrainer": "여러 Unity 게임에서 사용할 수 있는 인게임 트레이너입니다.",
+    "GlossMod/RDR2NativeTrainer": "레드 데드 리뎀션 2 싱글 플레이용 트레이너입니다.",
+    "GlossMod/nativedb": "GTA V와 레드 데드 리뎀션 시리즈의 네이티브 함수와 매개변수를 검색하세요.",
+    "AgentMods/Agent-Mod-Manager": "AI 에이전트로 게임 모드를 관리하세요.",
+    "aoe-top/rocom.aoe.top": "로코 킹덤 도감, 짝짓기, 부화 도구를 모았습니다.",
+    "aoe-top/wiki.aoe.top": "기술 노트와 유용한 자료를 정리한 XiaoMo의 위키입니다.",
+    "aoe-top/tools.aoe.top": "일상에 유용한 XiaoMo의 온라인 도구 모음입니다.",
+    "aoe-top/blog.aoe.top": "프로그래밍과 개발 경험을 기록한 XiaoMo의 블로그입니다.",
+    "aoe-top/status.aoe.top": "웹사이트와 서비스의 운영 상태를 확인하세요.",
+    "aoe-top/www.aoe.top": "프로젝트와 프로그래밍 팁을 공유하는 XiaoMo의 개인 사이트입니다.",
+    "aoe-top/tarot.aoe.top": "온라인에서 타로 카드를 뽑고 의미를 확인하세요."
   },
   "footer": {
     "backToTop": "맨 위로",
-    "openSource": "오픈소스",
-    "github": "GitHub",
-    "privacy": "개인정보 처리방침",
-    "terms": "이용약관",
-    "rights": "© {year} Glosc AI. All rights reserved."
+    "rights": "© {year} Glosc AI. 모든 권리 보유.",
+    "friends": "관련 링크"
   },
   "theme": {
     "toggle": "테마 전환"
@@ -43,8 +65,8 @@
   },
   "legal": {
     "backHome": "홈으로 돌아가기",
-    "notAvailable": "이 페이지는 아직 번역되지 않았습니다. 아래에 {lang} 버전을 표시합니다.",
-    "chinese": "중국어",
-    "english": "영어"
-  }
+    "contents": "목차"
+  },
+  "retry": "다시 시도",
+  "missing": "페이지를 찾을 수 없습니다"
 }

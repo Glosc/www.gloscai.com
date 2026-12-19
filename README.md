@@ -1,42 +1,30 @@
 # www.gloscai.com
 
-This template should help get you started developing with Vue 3 in Vite.
+The Glosc AI marketing site is a React 19 + Vite + TypeScript application. It uses Tailwind CSS v4 and shadcn/ui primitives for an accessible, responsive interface.
 
-## Recommended IDE Setup
+## Local development
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+The repository uses Yarn.
 
-## Recommended Browser Setup
+    yarn install
+    yarn dev
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Production build
 
-## Type Support for `.vue` Imports in TS
+The build type-checks the app, bundles the client, and pre-renders all 30 localized routes for SEO.
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+    yarn build
+    yarn preview
 
-## Customize configuration
+The format script formats React and build files with the repository Prettier settings.
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Features
 
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
+- Stitch-derived Blue Glass design system with light and dark themes
+- Responsive homepage with a glass G visual and project search by organization, language, and keyword
+- Public projects with a website from Glosc, GlossMod, AgentMods, and aoe-top, excluding forks and archived repositories
+- GitHub refresh per organization, with the display order and offline fallback defined in `src/content/projects.json`. Project translations and icons use `organization/repository` keys.
+- Privacy policy and terms in all ten languages, with a scroll-aware table of contents. Each localized page loads its own Markdown document from `src/content/legal/` and is pre-rendered for search engines.
+- Localized routes for Chinese, English, Japanese, Korean, French, German, Spanish, Russian, Portuguese, and Arabic
+- Browser-language detection, local theme/language preferences, canonical tags, alternate language tags, sitemap, and robots.txt
+- shadcn/ui Button, Card, DropdownMenu, Input, and Skeleton components
