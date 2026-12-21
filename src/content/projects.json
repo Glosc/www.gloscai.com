@@ -1,6 +1,12 @@
 [
   {
     "organization": "Glosc",
+    "name": "Glosc GEO",
+    "homepage": "https://geo.gloscai.com/",
+    "language": null
+  },
+  {
+    "organization": "Glosc",
     "name": "LingFlow",
     "htmlUrl": "https://github.com/Glosc/LingFlow",
     "homepage": "http://lingflow.gloscai.com/",

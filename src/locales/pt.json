@@ -1,7 +1,7 @@
 {
   "nav": {
     "brand": "Glosc AI",
-    "openSource": "Código aberto",
+    "openSource": "Projetos",
     "privacy": "Política de privacidade",
     "terms": "Termos de serviço",
     "home": "Início",
@@ -14,7 +14,7 @@
     "capabilities": ["Produtos de IA", "Código aberto", "Segurança"]
   },
   "openSource": {
-    "title": "Projetos de código aberto",
+    "title": "Produtos e código aberto",
     "search": "Buscar projetos",
     "all": "Todas as linguagens",
     "none": "Nenhum projeto encontrado",
@@ -27,6 +27,7 @@
     "allOrganizations": "Todos"
   },
   "projects": {
+    "Glosc/Glosc GEO": "Analise seu site e acompanhe menções à sua marca e referências nas buscas com IA.",
     "Glosc/LingFlow": "Traduza textos sem interromper a leitura.",
     "Glosc/Glosc-Copilot": "Assistente de IA para conversas, reuniões e trabalho em equipe.",
     "Glosc/VoxFlow": "Transcreva gravações ou converta texto em voz.",

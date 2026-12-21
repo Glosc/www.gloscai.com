@@ -1,7 +1,7 @@
 {
   "nav": {
     "brand": "Glosc AI",
-    "openSource": "开源项目",
+    "openSource": "项目",
     "privacy": "隐私政策",
     "terms": "服务条款",
     "home": "首页",
@@ -10,11 +10,11 @@
   "hero": {
     "intro": "我们是一支专注于实用 AI 产品与工具的开源团队。",
     "detail": "从跨语言阅读到语音创作，让 AI 融入日常生活。",
-    "ctaProducts": "探索开源项目",
+    "ctaProducts": "探索项目",
     "capabilities": ["AI 产品", "开源协作", "安全优先"]
   },
   "openSource": {
-    "title": "开源项目",
+    "title": "产品与开源项目",
     "search": "搜索项目",
     "all": "所有语言",
     "none": "没有找到匹配的项目",
@@ -27,6 +27,7 @@
     "allOrganizations": "全部"
   },
   "projects": {
+    "Glosc/Glosc GEO": "检测网站表现，追踪 AI 搜索中的品牌提及与引用。",
     "Glosc/LingFlow": "在阅读时即时翻译外语内容，不打断阅读节奏。",
     "Glosc/Glosc-Copilot": "跨平台 AI 助手，支持聊天、会议和工作区协作。",
     "Glosc/VoxFlow": "在语音与文字之间自由转换，轻松转写和朗读。",

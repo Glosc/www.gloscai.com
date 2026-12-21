@@ -7,6 +7,7 @@ import {
   Bot,
   Boxes,
   Cat,
+  ChartNoAxesCombined,
   Check,
   ChevronDown,
   Database,
@@ -34,7 +35,7 @@ import {
 } from 'lucide-react'
 import { useLocale } from '@/i18n'
 import { useRemoteData } from '@/hooks/use-remote-data'
-import { fetchProjects, initialProjects, organizations, type OrgRepo } from '@/lib/github'
+import { fetchProjects, initialProjects, organizations, type Project } from '@/lib/github'
 import { cn } from '@/lib/utils'
 import { GitHubIcon } from './github-icon'
 import { Button } from './ui/button'
@@ -48,6 +49,7 @@ import {
 import { Input } from './ui/input'
 
 const projectIcons = new Map<string, [LucideIcon, string]>([
+  ['Glosc/Glosc GEO', [ChartNoAxesCombined, 'from-teal-400 to-blue-600']],
   ['Glosc/LingFlow', [Languages, 'from-sky-400 via-blue-500 to-blue-700']],
   ['Glosc/Glosc-Copilot', [Sparkles, 'from-violet-400 via-violet-500 to-indigo-700']],
   ['Glosc/VoxFlow', [AudioLines, 'from-orange-300 via-orange-500 to-red-500']],
@@ -89,11 +91,11 @@ const languages = new Map([
   ['HTML', '#e34c26'],
 ])
 
-function fullName(project: OrgRepo) {
+function fullName(project: Project) {
   return `${project.organization}/${project.name}`
 }
 
-function ProjectCard({ project, description }: { project: OrgRepo; description: string }) {
+function ProjectCard({ project, description }: { project: Project; description: string }) {
   const {
     messages: { openSource: t },
   } = useLocale()
@@ -118,16 +120,18 @@ function ProjectCard({ project, description }: { project: OrgRepo; description: 
             <bdi>{name}</bdi>
           </a>
         </h3>
-        <span className="flex shrink-0 items-center gap-1.5 text-[13px] font-medium text-muted-foreground tabular-nums">
-          <Star className="size-[15px]" />
-          {stars}
-        </span>
+        {stars !== undefined && (
+          <span className="flex shrink-0 items-center gap-1.5 text-[13px] font-medium text-muted-foreground tabular-nums">
+            <Star className="size-[15px]" />
+            {stars}
+          </span>
+        )}
       </div>
       <CardDescription dir="auto" className="mt-4 mb-5 flex-1 text-sm leading-6">
         {description}
       </CardDescription>
       <CardFooter className="justify-between gap-2 border-t p-0 pt-3">
-        <div className="relative z-10 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] font-medium text-muted-foreground">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] font-medium text-muted-foreground">
           {language && (
             <span className="inline-flex items-center gap-2" dir="ltr">
               <span
@@ -137,33 +141,42 @@ function ProjectCard({ project, description }: { project: OrgRepo; description: 
               {language}
             </span>
           )}
-          <a
-            href={`https://github.com/${organization}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-primary"
-          >
-            <bdi>{organization}</bdi>
-          </a>
-        </div>
-        <div className="relative z-10 -me-1.5 flex gap-1 text-muted-foreground">
-          <Button variant="ghost" size="icon-sm" asChild>
+          {htmlUrl ? (
             <a
-              href={htmlUrl}
+              href={`https://github.com/${organization}`}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={fullName(project) + ' · ' + t.viewRepo}
-              title={t.viewRepo}
+              className="relative z-10 hover:text-primary"
             >
-              <GitHubIcon className="size-[17px]" />
+              <bdi>{organization}</bdi>
             </a>
-          </Button>
+          ) : (
+            <span className="inline-flex items-center gap-2">
+              <Globe className="size-4" />
+              <bdi>{new URL(homepage).hostname}</bdi>
+            </span>
+          )}
+        </div>
+        <div className="relative z-10 -me-1.5 flex gap-1 text-muted-foreground">
+          {htmlUrl && (
+            <Button variant="ghost" size="icon-sm" asChild>
+              <a
+                href={htmlUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={fullName(project) + ' · ' + t.viewRepo}
+                title={t.viewRepo}
+              >
+                <GitHubIcon className="size-[17px]" />
+              </a>
+            </Button>
+          )}
           <Button variant="ghost" size="icon-sm" asChild>
             <a
               href={homepage}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={fullName(project) + ' · ' + t.visit}
+              aria-label={(htmlUrl ? fullName(project) : name) + ' · ' + t.visit}
               title={t.visit}
             >
               <ExternalLink className="size-[17px]" />
@@ -200,7 +213,7 @@ export function ProjectDirectory() {
     .filter(
       ({ project, description }) =>
         (!selected || project.language === selected) &&
-        [fullName(project), description, project.description, project.language]
+        [fullName(project), project.homepage, description, project.description, project.language]
           .join(' ')
           .toLowerCase()
           .includes(term),
@@ -299,7 +312,11 @@ export function ProjectDirectory() {
         {results.length ? (
           <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 xl:gap-6">
             {results.map(({ project, description }) => (
-              <ProjectCard project={project} description={description} key={project.htmlUrl} />
+              <ProjectCard
+                project={project}
+                description={description}
+                key={project.htmlUrl ?? project.homepage}
+              />
             ))}
           </div>
         ) : (

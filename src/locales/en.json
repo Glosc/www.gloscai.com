@@ -1,7 +1,7 @@
 {
   "nav": {
     "brand": "Glosc AI",
-    "openSource": "Open Source",
+    "openSource": "Projects",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "home": "Home",
@@ -14,7 +14,7 @@
     "capabilities": ["AI products", "Open source", "Security first"]
   },
   "openSource": {
-    "title": "Open source projects",
+    "title": "Products & open source",
     "search": "Search projects",
     "all": "All languages",
     "none": "No projects match your search",
@@ -27,6 +27,7 @@
     "allOrganizations": "All"
   },
   "projects": {
+    "Glosc/Glosc GEO": "Audit your site and track brand mentions and citations in AI search results.",
     "Glosc/LingFlow": "Translate as you read without losing your place.",
     "Glosc/Glosc-Copilot": "An AI assistant for chats, meetings and shared workspaces.",
     "Glosc/VoxFlow": "Transcribe recordings or turn written text into speech.",

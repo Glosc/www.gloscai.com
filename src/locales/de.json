@@ -1,7 +1,7 @@
 {
   "nav": {
     "brand": "Glosc AI",
-    "openSource": "Open Source",
+    "openSource": "Projekte",
     "privacy": "Datenschutzerklärung",
     "terms": "Nutzungsbedingungen",
     "home": "Startseite",
@@ -14,7 +14,7 @@
     "capabilities": ["KI-Produkte", "Open Source", "Sicherheit"]
   },
   "openSource": {
-    "title": "Open-Source-Projekte",
+    "title": "Produkte und Open Source",
     "search": "Projekte suchen",
     "all": "Alle Sprachen",
     "none": "Keine passenden Projekte",
@@ -27,6 +27,7 @@
     "allOrganizations": "Alle"
   },
   "projects": {
+    "Glosc/Glosc GEO": "Website prüfen und Markenerwähnungen sowie Quellenangaben in der KI-Suche verfolgen.",
     "Glosc/LingFlow": "Fremdsprachige Texte direkt beim Lesen übersetzen.",
     "Glosc/Glosc-Copilot": "KI-Assistent für Chats, Besprechungen und Teamarbeit.",
     "Glosc/VoxFlow": "Sprache transkribieren und Texte vorlesen lassen.",

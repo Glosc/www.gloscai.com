@@ -22,22 +22,26 @@ function isListed(organization: string, name: string) {
   return !excludedProjects.has(`${organization}/${name}`)
 }
 
-export type OrgRepo = {
+export type Project = {
   organization: string
   name: string
   description?: string | null
-  htmlUrl: string
+  htmlUrl?: string
   homepage: string
-  stars: number
+  stars?: number
   language: string | null
 }
 
-// The first paint and the offline fallback use the same public repository snapshot.
-export const initialProjects: OrgRepo[] = projects.filter((repo) =>
+type OrgRepo = Project & { htmlUrl: string; stars: number }
+
+// The first paint and offline fallback include both product links and public repositories.
+export const initialProjects: Project[] = projects.filter((repo) =>
   isListed(repo.organization, repo.name),
 )
 export const organizations = [...new Set(initialProjects.map((project) => project.organization))]
-const projectOrder = new Map(initialProjects.map((repo, index) => [repo.htmlUrl, index]))
+const projectOrder = new Map(
+  initialProjects.map((repo, index) => [repo.htmlUrl ?? repo.homepage, index]),
+)
 
 type GithubRepoResponse = {
   name: string
@@ -101,10 +105,19 @@ export async function fetchProjects(signal: AbortSignal) {
   // Preserve the display order and fall back only for the organizations that failed.
   const unavailable: string[] = []
   const projects = results.flatMap((result, index) => {
-    if (result.status === 'fulfilled') return result.value
     const organization = organizations[index]!
-    unavailable.push(organization)
-    return initialProjects.filter((project) => project.organization === organization)
+    const saved = initialProjects.filter((project) => project.organization === organization)
+    if (result.status === 'rejected') {
+      unavailable.push(organization)
+      return saved
+    }
+
+    // Keep standalone products unless a public repository now lists the same website.
+    const sites = new Set(result.value.map((repo) => new URL(repo.homepage).href))
+    const products = saved.filter(
+      (item) => !item.htmlUrl && !sites.has(new URL(item.homepage).href),
+    )
+    return [...products, ...result.value]
   })
   return { projects, unavailable }
 }

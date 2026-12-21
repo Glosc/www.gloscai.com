@@ -1,7 +1,7 @@
 {
   "nav": {
     "brand": "Glosc AI",
-    "openSource": "オープンソース",
+    "openSource": "プロジェクト",
     "privacy": "プライバシーポリシー",
     "terms": "利用規約",
     "home": "ホーム",
@@ -14,7 +14,7 @@
     "capabilities": ["AI 製品", "オープンソース", "安全第一"]
   },
   "openSource": {
-    "title": "オープンソースプロジェクト",
+    "title": "製品とオープンソース",
     "search": "プロジェクトを検索",
     "all": "すべての言語",
     "none": "該当するプロジェクトがありません",
@@ -27,6 +27,7 @@
     "allOrganizations": "すべて"
   },
   "projects": {
+    "Glosc/Glosc GEO": "サイトを診断し、AI 検索でのブランドへの言及や引用を追跡。",
     "Glosc/LingFlow": "文章を読みながらその場で翻訳。",
     "Glosc/Glosc-Copilot": "チャット、会議、共同作業に対応する AI アシスタント。",
     "Glosc/VoxFlow": "音声の文字起こしとテキストの読み上げ。",

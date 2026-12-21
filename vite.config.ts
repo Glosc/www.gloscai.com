@@ -30,8 +30,27 @@ function legalDocuments(): Plugin {
   }
 }
 
+function devSitemaps(): Plugin {
+  return {
+    name: 'glosc-sitemaps',
+    configureServer(server) {
+      server.middlewares.use(async (req, res, next) => {
+        const path = req.url?.split('?')[0]
+        if (path !== '/sitemap.xml' && path !== '/sitemap-projects.xml') return next()
+        try {
+          const { sitemaps } = await server.ssrLoadModule('/src/entry-server.tsx')
+          res.setHeader('Content-Type', 'application/xml; charset=utf-8')
+          res.end(sitemaps[path])
+        } catch (error) {
+          next(error)
+        }
+      })
+    },
+  }
+}
+
 export default defineConfig({
-  plugins: [legalDocuments(), react(), tailwindcss()],
+  plugins: [legalDocuments(), devSitemaps(), react(), tailwindcss()],
   build: {
     rollupOptions: {
       output: {
